@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://horeca.greeceit.space/sitemap.xml
